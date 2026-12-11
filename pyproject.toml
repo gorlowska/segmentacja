@@ -1,0 +1,19 @@
+[project]
+name = "oxford-pet-segmentacja"
+version = "0.1.0"
+description = "Lab A i B: segmentacja kotów i psów (Oxford-IIIT Pet), metody klasyczne i sieci neuronowe"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "pillow",
+    "opencv-python>=4.8,<5",
+    "scikit-image",
+    "scikit-learn",
+    "tqdm",
+    "torch",
+    "torchvision",
+    "ipykernel",
+    "jupyterlab",
+]
