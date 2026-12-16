@@ -1,0 +1,63 @@
+{
+  "config": {
+    "model": "deeplabv3_mobilenet_v3_large",
+    "start_weights": "COCO_WITH_VOC_LABELS_V1",
+    "classes": [
+      "background",
+      "pet"
+    ],
+    "input_size": 384,
+    "batch_size": 8,
+    "epochs": 6,
+    "optimizer": "Adam",
+    "learning_rate": 0.0001,
+    "augmentation": "random horizontal flip",
+    "loss": "cross entropy, trimap 3 ignored",
+    "seed": 42
+  },
+  "best_epoch": 6,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.08875889264543177,
+      "val_iou": 0.958712657728236,
+      "val_dice": 0.9773538696156111,
+      "minutes": 2.3750192562739056
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.045298159507143755,
+      "val_iou": 0.9581182236503544,
+      "val_dice": 0.9766633637914867,
+      "minutes": 2.3297020832697553
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0350261002996653,
+      "val_iou": 0.9674417464338261,
+      "val_dice": 0.9823306716922314,
+      "minutes": 2.2938286781311037
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.027729355530185705,
+      "val_iou": 0.9615695166384922,
+      "val_dice": 0.978726435683221,
+      "minutes": 2.2436936179796856
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.02328486773742201,
+      "val_iou": 0.9673254581552481,
+      "val_dice": 0.9821914341913162,
+      "minutes": 2.284147346019745
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.01950215593957261,
+      "val_iou": 0.9676451975155373,
+      "val_dice": 0.9823601826357757,
+      "minutes": 2.2218446294466654
+    }
+  ]
+}
